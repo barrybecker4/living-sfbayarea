@@ -15,7 +15,7 @@ An independent experiment. Not affiliated with or endorsed by any data provider.
 Needs Node 22.12 or newer (20.19+ also works), plus [uv](https://docs.astral.sh/uv/) and `curl` to build the map.
 
 ```sh
-git clone https://github.com/andrewyao/living-sfbayarea && cd living-sfbayarea
+git clone https://github.com/barrybecker4/living-sfbayarea && cd living-sfbayarea
 npm install
 cp .env.example .env     # then set CITY=sfbayarea in .env
 npm run bake             # build the map tiles from public data
